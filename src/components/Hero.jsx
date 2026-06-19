@@ -8,7 +8,7 @@ function Hero() {
       <h1>Explore The World</h1>
       <p>Find Your Dream Destination</p>
 
-      <button onClick={() => navigate("/packages")} style={{width:"90px", marginLeft:"40%"}}>
+      <button onClick={() => navigate("/packages")} >
         Book Now
       </button>
 

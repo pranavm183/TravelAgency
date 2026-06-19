@@ -1,5 +1,5 @@
 body {
-  margin: 10;
+  margin: 5;
   font-family: Arial;
 }
 
@@ -23,6 +23,7 @@ body {
   background: url("/beach.jpg") center/cover no-repeat;
   height: 500px;
   text-align: center;
+  align-items: center;
   border-radius: 10px;
   color: rgb(241, 235, 236);
   display: flex;
@@ -33,12 +34,19 @@ body {
  .hero button {
   padding: 10px 20px;
   background: #57e3e3;
+  justify-content: center; 
   border-radius: 10px;
   text-align: center;
   border: 2px solid #066b6b; 
   color: rgb(27, 40, 39);
   cursor: pointer;
 } 
+
+/*Para*/
+.para{
+  margin: 30px 0;
+  text-align: center;
+}
 
 /* TITLE */
 .title {
@@ -73,11 +81,15 @@ body {
 }
 
 /* PAGES */
-.page {
+.destinipage {
   text-align: center;
   margin: 50px;
 }
 
+.page{
+  text-align: center;
+  margin: 50px;
+}
 /* FORM */
 .form {
   display: flex;
@@ -96,9 +108,10 @@ body {
 
 .sendbt {
   {
-  margin: 10px 0;
+  margin: 20px 0;
   padding: 10px;
   border-radius: 10px;
   border: 2px solid #0c2727; 
 }
 }
+

@@ -5,12 +5,14 @@ function Packages() {
   return (
     <>
       <Navbar />
-      <h1 className="page">Packages Page</h1>
-      <h3 className="page">Choose your travel package</h3>
+      <div className="page">
+        <h1 >Packages Page</h1>
+      <h3>Choose your travel package</h3>
 
       <p>Dubai</p>
       <p>Paris</p>
       <p>Tokyo</p>
+      </div>
       <Footer />
     </>
   );

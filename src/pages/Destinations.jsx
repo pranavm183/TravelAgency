@@ -5,9 +5,13 @@ function Destinations() {
   return (
     <>
       <Navbar />
-      <h1 className="page">Destinations Page</h1>
-
+      <div className="destinipage">
+        <h1>Destinations Page</h1>
       
+      <p>Dubai</p>
+      <p>Paris</p>
+      <p>Tokyo</p>
+      </div>
       <Footer />
     </>
   );
